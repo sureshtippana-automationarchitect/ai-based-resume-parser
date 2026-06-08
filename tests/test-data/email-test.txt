@@ -1,0 +1,9 @@
+Alex Johnson
+QA Lead
+
+Contact: alex.johnson@company.com
+Phone: 555-1234
+
+Skills: TypeScript, Playwright, Node.js
+
+Experience: 4 years

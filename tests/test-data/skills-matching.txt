@@ -1,0 +1,15 @@
+Michael Brown
+Test Automation Engineer
+
+Email: michael.brown@email.com
+
+Technical Skills:
+- Proficient in JavaScript and TypeScript
+- Experience with Playwright test automation
+- Selenium WebDriver expertise
+- API Testing with Postman
+- Node.js backend testing
+- CI/CD with Jenkins
+- Docker containerization
+
+Experience: 6 years in test automation

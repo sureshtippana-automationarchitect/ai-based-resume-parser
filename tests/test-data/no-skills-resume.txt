@@ -1,0 +1,10 @@
+Jane Smith
+QA Engineer
+
+Email: jane.smith@example.com
+Phone: (555) 123-4567
+
+Experience: 3 years
+
+Professional Summary:
+Dedicated professional with strong background in quality assurance.

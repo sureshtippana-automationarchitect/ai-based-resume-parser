@@ -1,0 +1,70 @@
+Sarah Martinez
+Automation Test Engineer
+
+sarah.martinez@email.com | (555) 789-1234 | LinkedIn: linkedin.com/in/sarahmartinez
+
+PROFESSIONAL SUMMARY
+Results-driven Automation Test Engineer with 7+ years of experience in designing and implementing 
+comprehensive test automation frameworks. Expert in Selenium, Cypress, and Playwright. Strong 
+background in API testing and performance testing.
+
+CORE COMPETENCIES
+• Test Automation: Selenium WebDriver, Playwright, Cypress, Appium
+• Programming Languages: JavaScript, TypeScript, Python, C#
+• API Testing: Postman, REST API, GraphQL
+• Performance Testing: JMeter, Load Testing
+• CI/CD: Jenkins, GitHub Actions, Azure DevOps
+• Database: SQL, MongoDB, PostgreSQL
+• Version Control: Git, GitHub, GitLab
+• Agile Methodologies: Scrum, Kanban
+• Test Management: JIRA, TestRail
+
+PROFESSIONAL EXPERIENCE
+
+Lead QA Automation Engineer
+Global Tech Solutions, Seattle, WA
+March 2020 - Present (4 years)
+
+• Lead automation testing initiatives for enterprise-level web applications
+• Design and implement automation testing framework using Playwright and TypeScript
+• Mentor junior QA engineers and conduct code reviews
+• Collaborate with cross-functional teams to ensure quality standards
+• Implement CI/CD pipelines for automated testing
+• Achieve 85% test automation coverage
+
+Senior QA Engineer
+Innovation Labs, Portland, OR
+July 2017 - February 2020 (2.5+ years)
+
+• Developed automated test scripts using Selenium and Python
+• Performed API testing using Postman and automated API tests
+• Created and executed test plans for mobile and web applications
+• Identified and tracked defects using JIRA
+• Conducted regression testing and smoke testing
+
+QA Engineer
+StartUp Tech, San Jose, CA
+January 2016 - June 2017 (1.5 years)
+
+• Performed manual testing of web applications
+• Created detailed test cases and test documentation
+• Participated in Agile ceremonies and sprint planning
+• Executed functional and non-functional testing
+
+EDUCATION
+
+Master of Science in Computer Science
+Stanford University, 2015
+
+Bachelor of Engineering in Software Engineering
+University of Washington, 2013
+
+CERTIFICATIONS
+• Certified Selenium Professional
+• ISTQB Advanced Level Test Automation Engineer
+• AWS Certified Solutions Architect
+
+PROJECTS
+• Developed open-source test automation framework for Node.js applications
+• Created testing utilities library used by 10+ teams
+• Contributed to Playwright community projects

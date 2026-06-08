@@ -1,0 +1,47 @@
+John Doe
+Senior QA Engineer
+
+Contact Information:
+Email: john.doe@gmail.com
+Phone: +1 9876543210
+Location: San Francisco, CA
+
+Professional Summary:
+Highly skilled QA Engineer with 5 years experience in test automation and quality assurance. 
+Proven track record of developing robust automation frameworks and leading QA initiatives.
+
+Technical Skills:
+- Programming: JavaScript, TypeScript, Python, Java
+- Test Automation: Playwright, Selenium, Cypress
+- API Testing: Postman, REST API
+- Testing Frameworks: Jest, Mocha, TestNG
+- Tools: JIRA, Git, Jenkins, Docker
+- Methodologies: Agile, Scrum, TDD, BDD
+
+Professional Experience:
+
+Senior QA Engineer | Tech Solutions Inc.
+January 2021 - Present (3+ years)
+- Developed and maintained automation testing framework using Playwright and TypeScript
+- Led a team of 4 QA engineers in implementing CI/CD pipelines
+- Reduced testing time by 60% through automation
+- Performed API testing and integration testing
+
+QA Engineer | Digital Innovations Corp.
+June 2019 - December 2020 (1.5 years)
+- Created test plans and test cases for web applications
+- Performed manual and automated testing using Selenium
+- Collaborated with developers to identify and fix bugs
+- Conducted regression testing and smoke testing
+
+Education:
+Bachelor of Science in Computer Science
+University of California, Berkeley
+2015 - 2019
+
+Certifications:
+- ISTQB Certified Tester
+- AWS Certified Cloud Practitioner
+
+Languages:
+English (Native), Spanish (Intermediate)

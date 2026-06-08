@@ -1,0 +1,974 @@
+{
+  "config": {
+    "configFile": "D:\\disprz_learnings\\resume-parser\\ai-based-resume-parser\\playwright.config.ts",
+    "rootDir": "D:/disprz_learnings/resume-parser/ai-based-resume-parser/tests",
+    "forbidOnly": false,
+    "fullyParallel": true,
+    "globalSetup": null,
+    "globalTeardown": null,
+    "globalTimeout": 0,
+    "grep": {},
+    "grepInvert": null,
+    "maxFailures": 0,
+    "metadata": {
+      "actualWorkers": 11
+    },
+    "preserveOutput": "always",
+    "projects": [
+      {
+        "outputDir": "D:/disprz_learnings/resume-parser/ai-based-resume-parser/test-results",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 11
+        },
+        "id": "",
+        "name": "",
+        "testDir": "D:/disprz_learnings/resume-parser/ai-based-resume-parser/tests",
+        "testIgnore": [],
+        "testMatch": [
+          "**/*.@(spec|test).?(c|m)[jt]s?(x)"
+        ],
+        "timeout": 30000
+      }
+    ],
+    "quiet": false,
+    "reporter": [
+      [
+        "html",
+        null
+      ],
+      [
+        "list",
+        null
+      ],
+      [
+        "json",
+        {
+          "outputFile": "test-results.json"
+        }
+      ]
+    ],
+    "reportSlowTests": {
+      "max": 5,
+      "threshold": 300000
+    },
+    "shard": null,
+    "tags": [],
+    "updateSnapshots": "missing",
+    "updateSourceMethod": "patch",
+    "version": "1.60.0",
+    "workers": 11,
+    "webServer": null
+  },
+  "suites": [
+    {
+      "title": "resumeParser.spec.ts",
+      "file": "resumeParser.spec.ts",
+      "column": 0,
+      "line": 0,
+      "specs": [],
+      "suites": [
+        {
+          "title": "Resume Parser Test Suite",
+          "file": "resumeParser.spec.ts",
+          "line": 19,
+          "column": 6,
+          "specs": [
+            {
+              "title": "TC-001: Should parse valid resume with all fields",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "",
+                  "projectName": "",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 40,
+                      "errors": [],
+                      "stdout": [
+                        {
+                          "text": "\nReading resume: valid-resume.txt...\n"
+                        },
+                        {
+                          "text": "Extracting name...\n"
+                        },
+                        {
+                          "text": "Extracting skills...\n"
+                        },
+                        {
+                          "text": "Extracting experience...\n"
+                        },
+                        {
+                          "text": "Generating JSON...\n"
+                        }
+                      ],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-06-05T08:39:36.541Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "aaaf84629647d77d7509-c21a11ce97384bad44b8",
+              "file": "resumeParser.spec.ts",
+              "line": 30,
+              "column": 9
+            },
+            {
+              "title": "TC-002: Should fail validation for resume without skills",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "",
+                  "projectName": "",
+                  "results": [
+                    {
+                      "workerIndex": 1,
+                      "parallelIndex": 1,
+                      "status": "passed",
+                      "duration": 46,
+                      "errors": [],
+                      "stdout": [
+                        {
+                          "text": "\nReading resume: no-skills-resume.txt...\n"
+                        },
+                        {
+                          "text": "Extracting name...\n"
+                        },
+                        {
+                          "text": "Extracting skills...\n"
+                        },
+                        {
+                          "text": "Extracting experience...\n"
+                        },
+                        {
+                          "text": "Generating JSON...\n"
+                        },
+                        {
+                          "text": "Schema Validation Failed (Expected)\n"
+                        }
+                      ],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-06-05T08:39:36.461Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "aaaf84629647d77d7509-b15fe789e63e1edcc539",
+              "file": "resumeParser.spec.ts",
+              "line": 81,
+              "column": 9
+            },
+            {
+              "title": "TC-003: Should fail validation for resume without name",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "",
+                  "projectName": "",
+                  "results": [
+                    {
+                      "workerIndex": 2,
+                      "parallelIndex": 2,
+                      "status": "passed",
+                      "duration": 41,
+                      "errors": [],
+                      "stdout": [
+                        {
+                          "text": "\nReading resume: no-name-resume.txt...\n"
+                        },
+                        {
+                          "text": "Extracting name...\n"
+                        },
+                        {
+                          "text": "Extracting skills...\n"
+                        },
+                        {
+                          "text": "Extracting experience...\n"
+                        },
+                        {
+                          "text": "Generating JSON...\n"
+                        },
+                        {
+                          "text": "Validation error displayed: Name is required\n"
+                        }
+                      ],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-06-05T08:39:36.690Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "aaaf84629647d77d7509-30b1545a6ac4620e8119",
+              "file": "resumeParser.spec.ts",
+              "line": 117,
+              "column": 9
+            },
+            {
+              "title": "TC-004: Should handle empty file with proper error",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "",
+                  "projectName": "",
+                  "results": [
+                    {
+                      "workerIndex": 3,
+                      "parallelIndex": 3,
+                      "status": "passed",
+                      "duration": 39,
+                      "errors": [],
+                      "stdout": [
+                        {
+                          "text": "\nReading resume: empty-resume.txt...\n"
+                        },
+                        {
+                          "text": "Proper exception handling: File is empty\n"
+                        }
+                      ],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-06-05T08:39:36.644Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "aaaf84629647d77d7509-9c6cad940b9aa3c567c2",
+              "file": "resumeParser.spec.ts",
+              "line": 148,
+              "column": 9
+            },
+            {
+              "title": "TC-005: Should extract experience years correctly",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "",
+                  "projectName": "",
+                  "results": [
+                    {
+                      "workerIndex": 4,
+                      "parallelIndex": 4,
+                      "status": "passed",
+                      "duration": 50,
+                      "errors": [],
+                      "stdout": [
+                        {
+                          "text": "\nReading resume: exp-test-6.txt...\n"
+                        },
+                        {
+                          "text": "Extracting name...\n"
+                        },
+                        {
+                          "text": "Extracting skills...\n"
+                        },
+                        {
+                          "text": "Extracting experience...\n"
+                        },
+                        {
+                          "text": "Generating JSON...\n"
+                        },
+                        {
+                          "text": "✓ Extracted 6 years from: \"Experience: 6 years\"\n"
+                        },
+                        {
+                          "text": "\nReading resume: exp-test-7.txt...\n"
+                        },
+                        {
+                          "text": "Extracting name...\n"
+                        },
+                        {
+                          "text": "Extracting skills...\n"
+                        },
+                        {
+                          "text": "Extracting experience...\n"
+                        },
+                        {
+                          "text": "Generating JSON...\n"
+                        },
+                        {
+                          "text": "✓ Extracted 7 years from: \"7+ years experience\"\n"
+                        },
+                        {
+                          "text": "\nReading resume: exp-test-8.txt...\n"
+                        },
+                        {
+                          "text": "Extracting name...\n"
+                        },
+                        {
+                          "text": "Extracting skills...\n"
+                        },
+                        {
+                          "text": "Extracting experience...\n"
+                        },
+                        {
+                          "text": "Generating JSON...\n"
+                        },
+                        {
+                          "text": "✓ Extracted 8 years from: \"8 years of experience in QA\"\n"
+                        },
+                        {
+                          "text": "\nReading resume: exp-test-10.txt...\n"
+                        },
+                        {
+                          "text": "Extracting name...\n"
+                        },
+                        {
+                          "text": "Extracting skills...\n"
+                        },
+                        {
+                          "text": "Extracting experience...\n"
+                        },
+                        {
+                          "text": "Generating JSON...\n"
+                        },
+                        {
+                          "text": "✓ Extracted 10 years from: \"10 years in automation testing\"\n"
+                        }
+                      ],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-06-05T08:39:36.854Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "aaaf84629647d77d7509-45dc89e3caaca1c2e900",
+              "file": "resumeParser.spec.ts",
+              "line": 164,
+              "column": 9
+            },
+            {
+              "title": "TC-006: Should extract email addresses correctly",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "",
+                  "projectName": "",
+                  "results": [
+                    {
+                      "workerIndex": 5,
+                      "parallelIndex": 5,
+                      "status": "passed",
+                      "duration": 41,
+                      "errors": [],
+                      "stdout": [
+                        {
+                          "text": "\nReading resume: email-test.txt...\n"
+                        },
+                        {
+                          "text": "Extracting name...\n"
+                        },
+                        {
+                          "text": "Extracting skills...\n"
+                        },
+                        {
+                          "text": "Extracting experience...\n"
+                        },
+                        {
+                          "text": "Generating JSON...\n"
+                        }
+                      ],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-06-05T08:39:36.833Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "aaaf84629647d77d7509-e44542e72e5c115a6b6f",
+              "file": "resumeParser.spec.ts",
+              "line": 197,
+              "column": 9
+            },
+            {
+              "title": "TC-007: Should extract phone numbers in different formats",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "",
+                  "projectName": "",
+                  "results": [
+                    {
+                      "workerIndex": 6,
+                      "parallelIndex": 6,
+                      "status": "passed",
+                      "duration": 46,
+                      "errors": [],
+                      "stdout": [
+                        {
+                          "text": "\nReading resume: phone-test-0.txt...\n"
+                        },
+                        {
+                          "text": "Extracting name...\n"
+                        },
+                        {
+                          "text": "Extracting skills...\n"
+                        },
+                        {
+                          "text": "Extracting experience...\n"
+                        },
+                        {
+                          "text": "Generating JSON...\n"
+                        },
+                        {
+                          "text": "✓ Extracted phone: +1 9876543210\n"
+                        },
+                        {
+                          "text": "\nReading resume: phone-test-1.txt...\n"
+                        },
+                        {
+                          "text": "Extracting name...\n"
+                        },
+                        {
+                          "text": "Extracting skills...\n"
+                        },
+                        {
+                          "text": "Extracting experience...\n"
+                        },
+                        {
+                          "text": "Generating JSON...\n"
+                        },
+                        {
+                          "text": "✓ Extracted phone: (555) 123-4567\n"
+                        },
+                        {
+                          "text": "\nReading resume: phone-test-2.txt...\n"
+                        },
+                        {
+                          "text": "Extracting name...\n"
+                        },
+                        {
+                          "text": "Extracting skills...\n"
+                        },
+                        {
+                          "text": "Extracting experience...\n"
+                        },
+                        {
+                          "text": "Generating JSON...\n"
+                        },
+                        {
+                          "text": "✓ Extracted phone: 555-123-4567\n"
+                        }
+                      ],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-06-05T08:39:36.651Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "aaaf84629647d77d7509-a05977a363b3507b0a68",
+              "file": "resumeParser.spec.ts",
+              "line": 223,
+              "column": 9
+            },
+            {
+              "title": "TC-008: Should match skills from dictionary",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "",
+                  "projectName": "",
+                  "results": [
+                    {
+                      "workerIndex": 7,
+                      "parallelIndex": 7,
+                      "status": "passed",
+                      "duration": 45,
+                      "errors": [],
+                      "stdout": [
+                        {
+                          "text": "\nReading resume: skills-matching.txt...\n"
+                        },
+                        {
+                          "text": "Extracting name...\n"
+                        },
+                        {
+                          "text": "Extracting skills...\n"
+                        },
+                        {
+                          "text": "Extracting experience...\n"
+                        },
+                        {
+                          "text": "Generating JSON...\n"
+                        }
+                      ],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-06-05T08:39:36.840Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "aaaf84629647d77d7509-94a3cc868d8cc9961544",
+              "file": "resumeParser.spec.ts",
+              "line": 257,
+              "column": 9
+            },
+            {
+              "title": "TC-009: Should process multiple resume files",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "",
+                  "projectName": "",
+                  "results": [
+                    {
+                      "workerIndex": 8,
+                      "parallelIndex": 8,
+                      "status": "passed",
+                      "duration": 39,
+                      "errors": [],
+                      "stdout": [
+                        {
+                          "text": "\nReading resume: batch-resume-1.txt...\n"
+                        },
+                        {
+                          "text": "Extracting name...\n"
+                        },
+                        {
+                          "text": "Extracting skills...\n"
+                        },
+                        {
+                          "text": "Extracting experience...\n"
+                        },
+                        {
+                          "text": "Generating JSON...\n"
+                        },
+                        {
+                          "text": "\nReading resume: batch-resume-2.txt...\n"
+                        },
+                        {
+                          "text": "Extracting name...\n"
+                        },
+                        {
+                          "text": "Extracting skills...\n"
+                        },
+                        {
+                          "text": "Extracting experience...\n"
+                        },
+                        {
+                          "text": "Generating JSON...\n"
+                        },
+                        {
+                          "text": "\nReading resume: batch-resume-3.txt...\n"
+                        },
+                        {
+                          "text": "Extracting name...\n"
+                        },
+                        {
+                          "text": "Extracting skills...\n"
+                        },
+                        {
+                          "text": "Extracting experience...\n"
+                        },
+                        {
+                          "text": "Generating JSON...\n"
+                        },
+                        {
+                          "text": "\nReading resume: email-test.txt...\n"
+                        },
+                        {
+                          "text": "Extracting name...\n"
+                        },
+                        {
+                          "text": "Extracting skills...\n"
+                        },
+                        {
+                          "text": "Extracting experience...\n"
+                        },
+                        {
+                          "text": "Generating JSON...\n"
+                        },
+                        {
+                          "text": "\nReading resume: empty-resume.txt...\n"
+                        },
+                        {
+                          "text": "\nReading resume: exp-test-10.txt...\n"
+                        },
+                        {
+                          "text": "Extracting name...\n"
+                        },
+                        {
+                          "text": "Extracting skills...\n"
+                        },
+                        {
+                          "text": "Extracting experience...\n"
+                        },
+                        {
+                          "text": "Generating JSON...\n"
+                        },
+                        {
+                          "text": "\nReading resume: exp-test-6.txt...\n"
+                        },
+                        {
+                          "text": "Extracting name...\n"
+                        },
+                        {
+                          "text": "Extracting skills...\n"
+                        },
+                        {
+                          "text": "Extracting experience...\n"
+                        },
+                        {
+                          "text": "Generating JSON...\n"
+                        },
+                        {
+                          "text": "\nReading resume: exp-test-7.txt...\n"
+                        },
+                        {
+                          "text": "Extracting name...\n"
+                        },
+                        {
+                          "text": "Extracting skills...\n"
+                        },
+                        {
+                          "text": "Extracting experience...\n"
+                        },
+                        {
+                          "text": "Generating JSON...\n"
+                        },
+                        {
+                          "text": "\nReading resume: exp-test-8.txt...\n"
+                        },
+                        {
+                          "text": "Extracting name...\n"
+                        },
+                        {
+                          "text": "Extracting skills...\n"
+                        },
+                        {
+                          "text": "Extracting experience...\n"
+                        },
+                        {
+                          "text": "Generating JSON...\n"
+                        },
+                        {
+                          "text": "\nReading resume: minimal-resume.txt...\n"
+                        },
+                        {
+                          "text": "Extracting name...\n"
+                        },
+                        {
+                          "text": "Extracting skills...\n"
+                        },
+                        {
+                          "text": "Extracting experience...\n"
+                        },
+                        {
+                          "text": "Generating JSON...\n"
+                        },
+                        {
+                          "text": "\nReading resume: no-name-resume.txt...\n"
+                        },
+                        {
+                          "text": "Extracting name...\n"
+                        },
+                        {
+                          "text": "Extracting skills...\n"
+                        },
+                        {
+                          "text": "Extracting experience...\n"
+                        },
+                        {
+                          "text": "Generating JSON...\n"
+                        },
+                        {
+                          "text": "\nReading resume: no-skills-resume.txt...\n"
+                        },
+                        {
+                          "text": "Extracting name...\n"
+                        },
+                        {
+                          "text": "Extracting skills...\n"
+                        },
+                        {
+                          "text": "Extracting experience...\n"
+                        },
+                        {
+                          "text": "Generating JSON...\n"
+                        },
+                        {
+                          "text": "\nReading resume: phone-test-0.txt...\n"
+                        },
+                        {
+                          "text": "Extracting name...\n"
+                        },
+                        {
+                          "text": "Extracting skills...\n"
+                        },
+                        {
+                          "text": "Extracting experience...\n"
+                        },
+                        {
+                          "text": "Generating JSON...\n"
+                        },
+                        {
+                          "text": "\nReading resume: phone-test-1.txt...\n"
+                        },
+                        {
+                          "text": "Extracting name...\n"
+                        },
+                        {
+                          "text": "Extracting skills...\n"
+                        },
+                        {
+                          "text": "Extracting experience...\n"
+                        },
+                        {
+                          "text": "Generating JSON...\n"
+                        },
+                        {
+                          "text": "\nReading resume: phone-test-2.txt...\n"
+                        },
+                        {
+                          "text": "Extracting name...\n"
+                        },
+                        {
+                          "text": "Extracting skills...\n"
+                        },
+                        {
+                          "text": "Extracting experience...\n"
+                        },
+                        {
+                          "text": "Generating JSON...\n"
+                        },
+                        {
+                          "text": "\nReading resume: skills-matching.txt...\n"
+                        },
+                        {
+                          "text": "Extracting name...\n"
+                        },
+                        {
+                          "text": "Extracting skills...\n"
+                        },
+                        {
+                          "text": "Extracting experience...\n"
+                        },
+                        {
+                          "text": "Generating JSON...\n"
+                        },
+                        {
+                          "text": "\nReading resume: valid-resume.txt...\n"
+                        },
+                        {
+                          "text": "Extracting name...\n"
+                        },
+                        {
+                          "text": "Extracting skills...\n"
+                        },
+                        {
+                          "text": "Extracting experience...\n"
+                        },
+                        {
+                          "text": "Generating JSON...\n"
+                        },
+                        {
+                          "text": "Processed 17 resume files\n"
+                        }
+                      ],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-06-05T08:39:36.960Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "aaaf84629647d77d7509-de22194f39a2122bc1ea",
+              "file": "resumeParser.spec.ts",
+              "line": 296,
+              "column": 9
+            },
+            {
+              "title": "TC-010: Should handle missing optional fields",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "",
+                  "projectName": "",
+                  "results": [
+                    {
+                      "workerIndex": 9,
+                      "parallelIndex": 9,
+                      "status": "passed",
+                      "duration": 48,
+                      "errors": [],
+                      "stdout": [
+                        {
+                          "text": "\nReading resume: minimal-resume.txt...\n"
+                        },
+                        {
+                          "text": "Extracting name...\n"
+                        },
+                        {
+                          "text": "Extracting skills...\n"
+                        },
+                        {
+                          "text": "Extracting experience...\n"
+                        },
+                        {
+                          "text": "Generating JSON...\n"
+                        }
+                      ],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-06-05T08:39:36.861Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "aaaf84629647d77d7509-679b4402267c9e298a3c",
+              "file": "resumeParser.spec.ts",
+              "line": 324,
+              "column": 9
+            }
+          ]
+        },
+        {
+          "title": "Test Execution Summary",
+          "file": "resumeParser.spec.ts",
+          "line": 349,
+          "column": 6,
+          "specs": [
+            {
+              "title": "Generate test summary report",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "",
+                  "projectName": "",
+                  "results": [
+                    {
+                      "workerIndex": 10,
+                      "parallelIndex": 10,
+                      "status": "passed",
+                      "duration": 3,
+                      "errors": [],
+                      "stdout": [
+                        {
+                          "text": "\n----------------------------------\n"
+                        },
+                        {
+                          "text": "Resume Parser Test Summary\n"
+                        },
+                        {
+                          "text": "----------------------------------\n"
+                        },
+                        {
+                          "text": "All test cases executed successfully\n"
+                        },
+                        {
+                          "text": "----------------------------------\n\n"
+                        }
+                      ],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-06-05T08:39:36.929Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "aaaf84629647d77d7509-76ee0c28259a65a1deee",
+              "file": "resumeParser.spec.ts",
+              "line": 350,
+              "column": 9
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "errors": [],
+  "stats": {
+    "startTime": "2026-06-05T08:39:35.111Z",
+    "duration": 1930.3590000000004,
+    "expected": 11,
+    "skipped": 0,
+    "unexpected": 0,
+    "flaky": 0
+  }
+}

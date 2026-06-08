@@ -1,0 +1,21 @@
+John Doe
+Senior QA Engineer
+
+Email: john.doe@gmail.com
+Phone: +1 9876543210
+
+Professional Summary:
+Experienced QA Engineer with 5 years experience in test automation.
+
+Skills:
+- JavaScript
+- TypeScript
+- Playwright
+- Selenium
+- API Testing
+- Automation Testing
+
+Experience:
+Senior QA Engineer at Tech Corp (2019-2024)
+- Developed automation frameworks
+- Led QA team of 5 engineers

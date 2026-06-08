@@ -1,0 +1,6 @@
+
+Email: anonymous@example.com
+
+Skills: JavaScript, Playwright, Selenium
+
+Experience: 2 years in automation testing

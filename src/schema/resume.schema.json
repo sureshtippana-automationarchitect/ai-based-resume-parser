@@ -1,0 +1,38 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "Resume Schema",
+  "description": "Schema for validating extracted resume data",
+  "type": "object",
+  "required": ["name", "skills"],
+  "properties": {
+    "name": {
+      "type": "string",
+      "description": "Full name of the candidate",
+      "minLength": 1
+    },
+    "email": {
+      "type": "string",
+      "description": "Email address",
+      "format": "email"
+    },
+    "phone": {
+      "type": "string",
+      "description": "Phone number",
+      "pattern": "^\\+?[0-9\\s\\-\\(\\)]+$"
+    },
+    "skills": {
+      "type": "array",
+      "description": "List of skills",
+      "items": {
+        "type": "string"
+      },
+      "minItems": 1,
+      "uniqueItems": true
+    },
+    "experienceYears": {
+      "type": "number",
+      "description": "Years of experience",
+      "minimum": 0
+    }
+  }
+}

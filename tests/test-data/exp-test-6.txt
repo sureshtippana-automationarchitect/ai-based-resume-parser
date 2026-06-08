@@ -1,0 +1,8 @@
+Test User
+QA Engineer
+
+Email: test@example.com
+
+Experience: 6 years
+
+Skills: JavaScript, Playwright, Selenium
